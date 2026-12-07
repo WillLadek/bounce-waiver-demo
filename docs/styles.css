@@ -109,7 +109,7 @@ legend span { margin-left: 5px; color: var(--muted); font-weight: 500; font-size
 .pass-grid .indicator { position: absolute; top: 8px; right: 8px; }
 .addon-grid .indicator { border-radius: 4px; }
 .addon-grid input:checked + .choice-content .indicator { border: 0; background: #6945da; }
-.addon-grid input:checked + .choice-content .indicator::after { content: '�'; color: #fff; font-size: 12px; font-weight: 800; }
+.addon-grid input:checked + .choice-content .indicator::after { content: '✓'; color: #fff; font-size: 12px; font-weight: 800; }
 .submit-strip { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-radius: 11px; background: #f6f3fd; padding: 10px 12px; margin-top: 16px; min-height: 65px; }
 .summary { color: #332452; font-weight: 700; font-size: 13px; margin-top: 3px; }
 

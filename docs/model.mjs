@@ -1,13 +1,13 @@
 export const passes = [
-  { id: 'hour', name: '1 Hour', description: 'Timed play', color: 'violet', icon: '?' },
-  { id: 'day', name: 'All Day', description: 'Open play', color: 'mint', icon: '?' },
-  { id: 'ultimate', name: 'Ultimate', description: 'Admission tier', color: 'peach', icon: '?' },
-  { id: 'unlimited', name: 'Unlimited', description: 'Admission tier', color: 'blue', icon: '�' },
+  { id: 'hour', name: '1 Hour', description: 'Timed play', color: 'violet', icon: '◷' },
+  { id: 'day', name: 'All Day', description: 'Open play', color: 'mint', icon: '☀' },
+  { id: 'ultimate', name: 'Ultimate', description: 'Admission tier', color: 'peach', icon: '◆' },
+  { id: 'unlimited', name: 'Unlimited', description: 'Admission tier', color: 'blue', icon: '∞' },
 ]
 
 export const addons = [
-  { id: 'zip', name: 'Zipline', icon: '?', color: 'mint' },
-  { id: 'spider', name: 'Spider Jump', icon: '?', color: 'peach' },
+  { id: 'zip', name: 'Zipline', icon: '↗', color: 'mint' },
+  { id: 'spider', name: 'Spider Jump', icon: '✧', color: 'peach' },
 ]
 
 const seeds = [

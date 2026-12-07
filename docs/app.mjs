@@ -53,8 +53,8 @@ function renderFamilies() {
     const avatar = element('span', 'avatar ' + family.color, family.name.slice(0, 2).toUpperCase())
     avatar.setAttribute('aria-hidden', 'true')
     const label = element('span', 'family-wording')
-    label.append(element('strong', '', family.name), element('small', '', family.children.map(child => child.name.split(' ')[0]).join(' � ')))
-    const chevron = element('span', 'chevron', '>')
+    label.append(element('strong', '', family.name), element('small', '', family.children.map(child => child.name.split(' ')[0]).join(' · ')))
+    const chevron = element('span', 'chevron', '›')
     chevron.setAttribute('aria-hidden', 'true')
     button.append(avatar, label, chevron)
     button.addEventListener('click', () => {
@@ -107,7 +107,7 @@ function renderSummary() {
   checkInButton.disabled = !child || !pass
   let summary = 'Select a child and an admission pass.'
   if (allCheckedIn) summary = 'Everyone in this family is checked in.'
-  else if (child) summary = child.name + ' � ' + (pass ? [pass.name, ...extras].join(' + ') : 'Choose a pass')
+  else if (child) summary = child.name + ' · ' + (pass ? [pass.name, ...extras].join(' + ') : 'Choose a pass')
   byId('summary').textContent = summary
 }
 
@@ -157,7 +157,7 @@ byId('new-waiver').addEventListener('click', () => {
   const available = sampleFamilies.filter(family => !session.families.some(saved => saved.id === family.id))
   const options = available.map(family => choice({
     name: 'sample', value: family.id, title: family.name,
-    detail: family.children.map(child => child.name).join(' � '),
+    detail: family.children.map(child => child.name).join(' · '),
   }))
   if (!options.length) return
   options[0].querySelector('input').checked = true

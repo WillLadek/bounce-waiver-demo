@@ -6,7 +6,7 @@
   <meta name="description" content="A standalone portfolio demo of the Bounce Around tablet check-in workflow.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'; connect-src 'none'">
   <meta name="theme-color" content="#f5f5fa">
-  <title>Bounce Around � Front Desk Demo</title>
+  <title>Bounce Around · Front Desk Demo</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
       </a>
       <div class="top-actions">
         <span class="demo-label"><span></span> Portfolio demo</span>
-        <button id="reset" class="button button-quiet" type="button"><span aria-hidden="true">?</span> Reset demo</button>
+        <button id="reset" class="button button-quiet" type="button"><span aria-hidden="true">↻</span> Reset demo</button>
       </div>
     </div>
   </header>
@@ -29,7 +29,7 @@
         <h1 id="page-title">Guest check-in</h1>
         <p>Find a family, pick a child, and get them ready to play.</p>
       </div>
-      <div class="hero-stamp" aria-hidden="true"><span class="stamp-icon">�</span><span>FRONT DESK<br>CHECK-IN</span></div>
+      <div class="hero-stamp" aria-hidden="true"><span class="stamp-icon">✓</span><span>FRONT DESK<br>CHECK-IN</span></div>
     </section>
     <div class="workspace">
       <aside class="panel families" aria-labelledby="family-title">
@@ -49,7 +49,7 @@
       <section class="panel check-in" aria-labelledby="check-in-title">
         <div class="check-in-head">
           <div><p class="eyebrow">CHECK-IN</p><h2 id="check-in-title"></h2><p id="guardian"></p></div>
-          <span class="waiver-status"><span aria-hidden="true">�</span> Sample waiver on file</span>
+          <span class="waiver-status"><span aria-hidden="true">✓</span> Sample waiver on file</span>
         </div>
         <form id="check-in-form">
           <fieldset>
@@ -66,7 +66,7 @@
           </fieldset>
           <div class="submit-strip">
             <div><div class="eyebrow">CHECK-IN SUMMARY</div><div id="summary" class="summary"></div></div>
-            <button class="button button-primary" id="check-in-button" type="submit">Check in <span aria-hidden="true">?</span></button>
+            <button class="button button-primary" id="check-in-button" type="submit">Check in <span aria-hidden="true">↗</span></button>
           </div>
         </form>
       </section>
@@ -75,15 +75,15 @@
         <div id="visits"></div>
       </section>
     </div>
-    <footer><span>Fictional records � No live systems connected</span><span>Built by Will Ladek</span></footer>
+    <footer><span>Fictional records · No live systems connected</span><span>Built by Will Ladek</span></footer>
   </main>
   <p id="notification" class="notification" role="status" aria-live="polite"></p>
   <dialog id="waiver-dialog" aria-labelledby="waiver-title">
     <form id="waiver-form">
-      <div class="dialog-head"><div><p class="eyebrow">DEMO ONLY</p><h2 id="waiver-title">Create a sample waiver</h2></div><button id="close-waiver" type="button" class="button button-quiet" aria-label="Close sample waiver dialog">x</button></div>
+      <div class="dialog-head"><div><p class="eyebrow">DEMO ONLY</p><h2 id="waiver-title">Create a sample waiver</h2></div><button id="close-waiver" type="button" class="button button-quiet" aria-label="Close sample waiver dialog">×</button></div>
       <p class="dialog-hint">Choose a fictional family. This creates a sample record for check-in without a signature or waiver agreement.</p>
       <fieldset><legend class="sr-only">Sample family</legend><div id="waiver-choices" class="dialog-choices"></div></fieldset>
-      <button id="save-waiver" class="button button-primary" type="submit">Create sample waiver <span aria-hidden="true">?</span></button>
+      <button id="save-waiver" class="button button-primary" type="submit">Create sample waiver <span aria-hidden="true">↗</span></button>
     </form>
   </dialog>
   <script type="module" src="./app.mjs"></script>
