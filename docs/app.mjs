@@ -1,4 +1,4 @@
-import { passes, addons, sampleFamilies, freshSession, matchingFamilies, createSampleWaiver, addVisit } from './model.mjs'
+import { passes, addons, sampleFamilies, freshSession, matchingFamilies, createSampleWaiver, addVisit } from './model.mjs?v=2'
 
 const byId = id => document.getElementById(id)
 const form = byId('check-in-form')
